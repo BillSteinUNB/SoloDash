@@ -1,0 +1,11 @@
+node_modules/
+.expo/
+.vercel/
+dist/
+web-build/
+*.log
+.env
+.env.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
